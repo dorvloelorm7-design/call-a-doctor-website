@@ -832,7 +832,7 @@ p {
 
 .about-image {
   width: 100%;
-  aspect-ratio: 4/3;
+  aspect-ratio: 3/4;
   background-color: var(--color-accent-light);
   border-radius: var(--border-radius-lg);
   display: flex;
@@ -2499,6 +2499,11 @@ p {
   .about-grid {
     grid-template-columns: 1fr;
     gap: var(--space-10);
+  }
+
+  .about-image {
+    aspect-ratio: 4/3;
+    max-height: 350px;
   }
 
   .services-grid {

@@ -33,6 +33,14 @@ document.addEventListener('DOMContentLoaded', function () {
       link.addEventListener('click', closeMenu);
     });
 
+    var menuCloseBtn = navList.querySelector('.menu-close');
+    if (menuCloseBtn) {
+      menuCloseBtn.addEventListener('click', function () {
+        closeMenu();
+        menuToggle.focus();
+      });
+    }
+
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && navList.classList.contains('open')) {
         closeMenu();

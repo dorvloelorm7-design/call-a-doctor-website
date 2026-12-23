@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Call A Doctor — Non Profit Organisation</title>
   <meta name="description" content="Call A Doctor LBG is a Ghana-based nonprofit focused on equitable access to preventive healthcare, screening, health education, and community-health initiatives.">
-  <link rel="canonical" href="">
+  <!-- canonical URL to be set when domain is configured -->
   <meta property="og:title" content="Call A Doctor — Non Profit Organisation">
   <meta property="og:description" content="A Ghana-based nonprofit focused on equitable access to preventive healthcare and community health services.">
   <meta property="og:type" content="website">
@@ -50,7 +50,7 @@
         <p>We collaborate with healthcare professionals, communities and partners to provide accessible screening, health education, safe referrals and sustainable community-health initiatives across Ghana.</p>
         <div class="hero-actions">
           <a href="donate.html" class="btn btn-white btn-lg">Support Our Cause</a>
-          <a href="about.html" class="btn btn-outline btn-lg" style="border-color: rgba(255,255,255,0.4); color: #fff;">Learn More</a>
+          <a href="about.html" class="btn btn-outline-light btn-lg">Learn More</a>
         </div>
       </div>
       <div class="hero-image">
@@ -173,7 +173,7 @@
         <p>Your support helps us connect more communities with the medical care they deserve. Join us in making healthcare accessible for all.</p>
         <div class="cta-actions">
           <a href="donate.html" class="btn btn-white btn-lg">Donate Now</a>
-          <a href="contact.html" class="btn btn-outline btn-lg" style="border-color: rgba(255,255,255,0.4); color: #fff;">Get Involved</a>
+          <a href="contact.html" class="btn btn-outline-light btn-lg">Get Involved</a>
         </div>
       </div>
     </section>
@@ -212,27 +212,96 @@
           <h3 class="text-center video-section-title">Event Highlights</h3>
           <div class="video-grid">
             <div class="video-item">
-              <video controls preload="metadata" poster="assets/images/screening-consultation.png">
-                <source src="assets/videos/screening-clip-1.mp4" type="video/mp4">
-              </video>
+              <div class="video-player" data-video>
+                <video preload="metadata" poster="assets/images/screening-consultation.png" playsinline>
+                  <source src="assets/videos/screening-clip-1.mp4" type="video/mp4">
+                </video>
+                <div class="video-overlay">
+                  <button class="video-play-btn" aria-label="Play video">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path class="play-icon" d="M8 5v14l11-7z"/>
+                      <path class="pause-icon" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                    </svg>
+                  </button>
+                </div>
+                <div class="video-controls">
+                  <div class="video-progress" data-progress>
+                    <div class="video-progress-filled" data-progress-filled></div>
+                  </div>
+                  <div class="video-controls-bar">
+                    <span class="video-time" data-time>0:00 / 0:00</span>
+                    <div class="video-controls-right">
+                      <button class="video-ctrl-btn" data-fullscreen aria-label="Fullscreen">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
               <div class="video-caption">
                 <div class="video-caption-dot" aria-hidden="true"></div>
                 <span>Community Consultation</span>
               </div>
             </div>
             <div class="video-item">
-              <video controls preload="metadata" poster="assets/images/health-worker.png">
-                <source src="assets/videos/screening-clip-2.mp4" type="video/mp4">
-              </video>
+              <div class="video-player" data-video>
+                <video preload="metadata" poster="assets/images/health-worker.png" playsinline>
+                  <source src="assets/videos/screening-clip-2.mp4" type="video/mp4">
+                </video>
+                <div class="video-overlay">
+                  <button class="video-play-btn" aria-label="Play video">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path class="play-icon" d="M8 5v14l11-7z"/>
+                      <path class="pause-icon" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                    </svg>
+                  </button>
+                </div>
+                <div class="video-controls">
+                  <div class="video-progress" data-progress>
+                    <div class="video-progress-filled" data-progress-filled></div>
+                  </div>
+                  <div class="video-controls-bar">
+                    <span class="video-time" data-time>0:00 / 0:00</span>
+                    <div class="video-controls-right">
+                      <button class="video-ctrl-btn" data-fullscreen aria-label="Fullscreen">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
               <div class="video-caption">
                 <div class="video-caption-dot" aria-hidden="true"></div>
                 <span>Health Monitoring</span>
               </div>
             </div>
             <div class="video-item">
-              <video controls preload="metadata" poster="assets/images/screening-bp-check.png">
-                <source src="assets/videos/screening-clip-3.mp4" type="video/mp4">
-              </video>
+              <div class="video-player" data-video>
+                <video preload="metadata" poster="assets/images/screening-bp-check.png" playsinline>
+                  <source src="assets/videos/screening-clip-3.mp4" type="video/mp4">
+                </video>
+                <div class="video-overlay">
+                  <button class="video-play-btn" aria-label="Play video">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path class="play-icon" d="M8 5v14l11-7z"/>
+                      <path class="pause-icon" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                    </svg>
+                  </button>
+                </div>
+                <div class="video-controls">
+                  <div class="video-progress" data-progress>
+                    <div class="video-progress-filled" data-progress-filled></div>
+                  </div>
+                  <div class="video-controls-bar">
+                    <span class="video-time" data-time>0:00 / 0:00</span>
+                    <div class="video-controls-right">
+                      <button class="video-ctrl-btn" data-fullscreen aria-label="Fullscreen">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3H5a2 2 0 00-2 2v3m18 0V5a2 2 0 00-2-2h-3m0 18h3a2 2 0 002-2v-3M3 16v3a2 2 0 002 2h3"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
               <div class="video-caption">
                 <div class="video-caption-dot" aria-hidden="true"></div>
                 <span>Blood Pressure Screening</span>
@@ -356,6 +425,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

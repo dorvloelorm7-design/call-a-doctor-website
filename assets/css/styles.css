@@ -1243,7 +1243,7 @@ p {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: top;
+  object-position: center 30%;
   transition: transform var(--transition-slow);
 }
 
@@ -2424,6 +2424,16 @@ p {
     display: none;
   }
 
+  .lightbox-close {
+    top: var(--space-3);
+    right: var(--space-3);
+    width: 44px;
+    height: 44px;
+    background: rgba(255, 255, 255, 0.25);
+    font-size: 28px;
+    z-index: 210;
+  }
+
   .lightbox-nav {
     width: 40px;
     height: 40px;
@@ -2435,6 +2445,11 @@ p {
 
   .lightbox-next {
     right: var(--space-2);
+  }
+
+  .lightbox-img {
+    max-width: 95vw;
+    max-height: 75vh;
   }
 }
 

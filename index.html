@@ -54,7 +54,7 @@
         </div>
       </div>
       <div class="hero-image">
-        <img src="assets/images/doctor-hero.jpg" alt="A doctor in a white lab coat with a stethoscope reviewing medical documents" class="hero-photo">
+        <img src="assets/images/doctor-hero.jpg" alt="A doctor in a white lab coat with a stethoscope reviewing medical documents" class="hero-photo" fetchpriority="high" width="400" height="533">
       </div>
     </div>
   </section>
@@ -67,7 +67,7 @@
         <div class="about-grid">
           <div class="about-image-wrapper reveal-left">
             <div class="about-image" style="background: none; padding: 0; overflow: hidden;">
-              <img src="assets/images/screening-consultation.png" alt="Call A Doctor volunteer conducting a health consultation during a community screening event" style="width: 100%; height: 100%; object-fit: cover;">
+              <img src="assets/images/screening-consultation.jpg" alt="Call A Doctor volunteer conducting a health consultation during a community screening event" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
             <div class="about-accent" aria-hidden="true"></div>
             <div class="about-accent-top" aria-hidden="true"></div>
@@ -188,22 +188,22 @@
       <div class="container">
         <div class="gallery-grid stagger-children">
           <div class="gallery-item gallery-item-tall">
-            <img src="assets/images/screening-bp-check.png" alt="A health worker taking a community member's blood pressure during the screening event" loading="lazy">
+            <img src="assets/images/screening-bp-check.jpg" alt="A health worker taking a community member's blood pressure during the screening event" loading="lazy">
           </div>
           <div class="gallery-item">
-            <img src="assets/images/team-photo.png" alt="Two Call A Doctor team members in green polo shirts at the screening event" loading="lazy">
+            <img src="assets/images/team-photo.jpg" alt="Two Call A Doctor team members in green polo shirts at the screening event" loading="lazy">
           </div>
           <div class="gallery-item">
-            <img src="assets/images/health-worker.png" alt="A Call A Doctor health worker consulting with a community member using a monitoring device" loading="lazy">
+            <img src="assets/images/health-worker.jpg" alt="A Call A Doctor health worker consulting with a community member using a monitoring device" loading="lazy">
           </div>
           <div class="gallery-item gallery-item-tall">
-            <img src="assets/images/screening-patient.png" alt="A community member receiving a blood pressure check during the health screening" loading="lazy">
+            <img src="assets/images/screening-patient.jpg" alt="A community member receiving a blood pressure check during the health screening" loading="lazy">
           </div>
           <div class="gallery-item">
-            <img src="assets/images/community-outreach.png" alt="Community members arriving at the health screening event" loading="lazy">
+            <img src="assets/images/community-outreach.jpg" alt="Community members arriving at the health screening event" loading="lazy">
           </div>
           <div class="gallery-item">
-            <img src="assets/images/team-group.png" alt="The Call A Doctor volunteer team in matching green polo shirts at the screening event" loading="lazy">
+            <img src="assets/images/team-group.jpg" alt="The Call A Doctor volunteer team in matching green polo shirts at the screening event" loading="lazy">
           </div>
         </div>
 
@@ -213,7 +213,7 @@
           <div class="video-grid">
             <div class="video-item">
               <div class="video-player" data-video>
-                <video preload="metadata" poster="assets/images/screening-consultation.png" playsinline>
+                <video preload="metadata" poster="assets/images/screening-consultation.jpg" playsinline>
                   <source src="assets/videos/screening-clip-1.mp4" type="video/mp4">
                 </video>
                 <div class="video-overlay">
@@ -245,7 +245,7 @@
             </div>
             <div class="video-item">
               <div class="video-player" data-video>
-                <video preload="metadata" poster="assets/images/health-worker.png" playsinline>
+                <video preload="metadata" poster="assets/images/health-worker.jpg" playsinline>
                   <source src="assets/videos/screening-clip-2.mp4" type="video/mp4">
                 </video>
                 <div class="video-overlay">
@@ -277,7 +277,7 @@
             </div>
             <div class="video-item">
               <div class="video-player" data-video>
-                <video preload="metadata" poster="assets/images/screening-bp-check.png" playsinline>
+                <video preload="metadata" poster="assets/images/screening-bp-check.jpg" playsinline>
                   <source src="assets/videos/screening-clip-3.mp4" type="video/mp4">
                 </video>
                 <div class="video-overlay">
@@ -424,6 +424,21 @@
       </div>
     </div>
   </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/233246362222" class="whatsapp-float" aria-label="Chat with us on WhatsApp (opens in new tab)" target="_blank" rel="noopener">
+    <span class="whatsapp-tooltip">Chat with us</span>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true"><path d="M16.004 0h-.008C7.174 0 0 7.176 0 16.004c0 3.5 1.128 6.744 3.046 9.378L1.054 31.29l6.118-1.958a15.9 15.9 0 008.832 2.666C24.826 31.998 32 24.822 32 16.004 32 7.176 24.826 0 16.004 0zm9.342 22.616c-.396 1.116-2.312 2.07-3.21 2.148-.9.082-1.74.4-5.846-1.218-4.956-1.95-8.09-7.014-8.334-7.338-.24-.324-1.962-2.61-1.962-4.98s1.242-3.534 1.686-4.014c.444-.48.966-.6 1.29-.6s.648.006.93.018c.3.012.702-.114 1.098.84.396.954 1.35 3.288 1.47 3.528.12.24.198.516.036.84-.162.324-.24.522-.48.804-.24.282-.504.63-.72.846-.24.24-.492.498-.21.978s1.242 2.052 2.67 3.324c1.836 1.632 3.384 2.142 3.864 2.382.48.24.762.198 1.044-.12.282-.318 1.212-1.416 1.536-1.902.324-.48.648-.396 1.092-.24.444.162 2.826 1.332 3.306 1.572.48.24.804.36.924.558.114.198.114 1.158-.282 2.274z"/></svg>
+  </a>
+
+  <!-- Photo Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox-nav lightbox-prev" aria-label="Previous photo">&#8249;</button>
+    <button class="lightbox-nav lightbox-next" aria-label="Next photo">&#8250;</button>
+    <img class="lightbox-img" src="" alt="">
+    <div class="lightbox-caption"></div>
+  </div>
 
   <script src="assets/js/main.js" defer></script>
 </body>

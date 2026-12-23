@@ -1544,17 +1544,36 @@ p {
   background: var(--color-bg-primary);
 }
 
-.partners-banner {
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-8);
   margin-top: var(--space-10);
-  max-width: 450px;
+  max-width: 900px;
   margin-inline: auto;
 }
 
-.partners-banner img {
+.partner-card {
+  background: #fff;
+  border-radius: var(--border-radius-lg);
+  padding: var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-base);
+}
+
+.partner-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.partner-card img {
   width: 100%;
   height: auto;
-  border-radius: var(--border-radius-lg);
-  box-shadow: var(--shadow-lg);
+  border-radius: var(--border-radius);
 }
 
 /* Legacy testimonial classes — keep for backward compat */
@@ -2634,6 +2653,11 @@ p {
   .value-card,
   .involved-card {
     padding: var(--space-8);
+  }
+
+  .partners-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
   }
 
   .gallery-grid {

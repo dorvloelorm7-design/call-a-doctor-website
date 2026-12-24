@@ -1320,7 +1320,7 @@ p {
   content: '';
   position: absolute;
   inset: 0;
-  border-radius: var(--border-radius-lg);
+  border-radius: inherit;
   padding: 2px;
   background: linear-gradient(135deg, var(--color-green-bright), var(--color-gold), var(--color-green-primary));
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
@@ -2796,6 +2796,38 @@ p {
     gap: var(--space-6);
     max-width: 350px;
     margin: 0 auto;
+  }
+
+  /* Center the "Event Highlights" heading over the single-column videos */
+  .video-section {
+    text-align: center;
+  }
+
+  /* The stacked videos are too tall to reach the scroll-reveal threshold
+     on a landscape phone, so show them without the animation */
+  .video-section.reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* 44px touch targets for the video controls */
+  .video-controls {
+    padding-top: var(--space-4);
+  }
+
+  .video-progress {
+    height: 4px;
+    padding: 20px 0;
+    margin-bottom: 0;
+  }
+
+  .video-ctrl-btn {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .video-caption span {
+    font-size: var(--text-sm);
   }
 
   .testimonials-grid,

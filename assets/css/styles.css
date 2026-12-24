@@ -2714,17 +2714,18 @@ p {
   .partners-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-5);
-    max-width: 100%;
+    max-width: 520px;
   }
 
+  /* Ratio-based height so object-fit: cover doesn't cut off logos */
   .partner-card {
-    padding: 0;
-    height: 120px;
+    height: auto;
+    aspect-ratio: 4 / 3;
   }
 
   .partner-card:last-child:nth-child(odd) {
     grid-column: 1 / -1;
-    max-width: 50%;
+    width: calc(50% - var(--space-5) / 2);
     justify-self: center;
   }
 
@@ -2914,14 +2915,9 @@ p {
     gap: var(--space-4);
   }
 
-  .partner-card {
-    padding: 0;
-    height: 100px;
-  }
-
   .partner-card:last-child:nth-child(odd) {
     grid-column: 1 / -1;
-    max-width: 50%;
+    width: calc(50% - var(--space-4) / 2);
     justify-self: center;
   }
 

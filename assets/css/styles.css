@@ -1561,13 +1561,14 @@ p {
 .partner-card {
   background: #fff;
   border-radius: var(--border-radius-lg);
-  padding: var(--space-4);
+  padding: var(--space-6);
   display: flex;
   align-items: center;
   justify-content: center;
   border: 1px solid rgba(0, 0, 0, 0.06);
   box-shadow: var(--shadow-sm);
   transition: all var(--transition-base);
+  min-height: 120px;
 }
 
 .partner-card:hover {
@@ -1579,6 +1580,8 @@ p {
   width: 100%;
   height: auto;
   border-radius: var(--border-radius);
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
 }
 
 /* Legacy testimonial classes — keep for backward compat */
@@ -2706,6 +2709,12 @@ p {
   .partners-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-6);
+    max-width: 100%;
+  }
+
+  .partner-card {
+    padding: var(--space-5);
+    min-height: 100px;
   }
 
   .gallery-grid {
@@ -2855,6 +2864,16 @@ p {
 
   .partners-section {
     padding: var(--space-10) 0;
+  }
+
+  .partners-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+  }
+
+  .partner-card {
+    padding: var(--space-4);
+    min-height: 90px;
   }
 
   .gallery-grid {

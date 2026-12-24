@@ -1556,8 +1556,8 @@ p {
 
 .partner-card {
   flex: 0 0 auto;
-  width: 180px;
-  height: 100px;
+  width: 250px;
+  height: 140px;
   display: flex;
   align-items: center;
   justify-content: center;

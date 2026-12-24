@@ -1278,8 +1278,8 @@ p {
 
 .video-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--space-8);
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-6);
 }
 
 .video-item {
@@ -2529,6 +2529,10 @@ p {
 
   .contact-grid {
     grid-template-columns: 1fr;
+  }
+
+  .video-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .donate-options {

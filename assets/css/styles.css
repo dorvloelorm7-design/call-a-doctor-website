@@ -1551,10 +1551,10 @@ p {
 
 .partners-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: var(--space-8);
   margin-top: var(--space-10);
-  max-width: 900px;
+  max-width: 1000px;
   margin-inline: auto;
 }
 

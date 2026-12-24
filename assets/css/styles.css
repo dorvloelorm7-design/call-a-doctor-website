@@ -1220,7 +1220,7 @@ p {
   overflow: hidden;
   position: relative;
   cursor: pointer;
-  border: 2px solid rgba(26, 138, 53, 0.2);
+  border: 3px solid rgba(26, 138, 53, 0.35);
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
   transition: all var(--transition-base);
 }
@@ -1236,7 +1236,7 @@ p {
 
 .gallery-item:hover {
   transform: translateY(-6px);
-  border-color: rgba(26, 138, 53, 0.45);
+  border-color: rgba(26, 138, 53, 0.6);
   box-shadow: 0 12px 32px rgba(26, 138, 53, 0.2), 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 

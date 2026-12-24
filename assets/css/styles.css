@@ -1285,6 +1285,7 @@ p {
   margin-bottom: var(--space-10);
   position: relative;
   display: inline-block;
+  color: #fff;
 }
 
 .video-section-title::after {
@@ -1306,12 +1307,13 @@ p {
 }
 
 .video-item {
-  border-radius: var(--border-radius-lg);
+  border-radius: var(--border-radius-xl);
   overflow: hidden;
-  box-shadow: var(--shadow-lg);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
   background: linear-gradient(145deg, #111, #1a1a1a);
   transition: all var(--transition-base);
   position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .video-item::before {
@@ -1332,7 +1334,8 @@ p {
 
 .video-item:hover {
   transform: translateY(-6px);
-  box-shadow: var(--shadow-xl), 0 8px 30px rgba(34, 197, 94, 0.15);
+  border-color: rgba(34, 197, 94, 0.5);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4), 0 8px 30px rgba(34, 197, 94, 0.2);
 }
 
 .video-item:hover::before {

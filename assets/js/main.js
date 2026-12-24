@@ -67,6 +67,13 @@ document.addEventListener('DOMContentLoaded', function () {
         if (entry.isIntersecting) {
           entry.target.classList.add('visible');
           observer.unobserve(entry.target);
+          // Drop the stagger classes once the entrance finishes, otherwise the
+          // per-child transition-delay also delays every later hover effect
+          if (entry.target.classList.contains('stagger-children')) {
+            setTimeout(function () {
+              entry.target.classList.remove('stagger-children', 'visible');
+            }, 1100);
+          }
         }
       });
     }, {

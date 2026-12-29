@@ -215,6 +215,85 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   });
 
+  // Contact form submission
+  var contactForm = document.getElementById('contact-form');
+  if (contactForm) {
+    var SCRIPT_URL = 'YOUR_GOOGLE_APPS_SCRIPT_URL_HERE';
+
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      var btn = document.getElementById('submit-btn');
+      var btnText = btn.querySelector('.btn-text');
+      var btnLoading = btn.querySelector('.btn-loading');
+      var status = document.getElementById('form-status');
+
+      // Validate fields
+      var firstName = contactForm.querySelector('[name="first_name"]').value.trim();
+      var lastName = contactForm.querySelector('[name="last_name"]').value.trim();
+      var email = contactForm.querySelector('[name="email"]').value.trim();
+      var subject = contactForm.querySelector('[name="subject"]').value;
+      var message = contactForm.querySelector('[name="message"]').value.trim();
+
+      if (!firstName || !lastName || !email || !subject || !message) {
+        status.style.display = 'block';
+        status.style.background = '#fef2f2';
+        status.style.color = '#991b1b';
+        status.style.border = '1px solid #fecaca';
+        status.textContent = 'Please fill in all fields.';
+        return;
+      }
+
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        status.style.display = 'block';
+        status.style.background = '#fef2f2';
+        status.style.color = '#991b1b';
+        status.style.border = '1px solid #fecaca';
+        status.textContent = 'Please enter a valid email address.';
+        return;
+      }
+
+      // Show loading state
+      btn.disabled = true;
+      btnText.style.display = 'none';
+      btnLoading.style.display = 'inline';
+      status.style.display = 'none';
+
+      fetch(SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          first_name: firstName,
+          last_name: lastName,
+          email: email,
+          subject: subject,
+          message: message
+        })
+      })
+      .then(function () {
+        status.style.display = 'block';
+        status.style.background = '#f0fdf4';
+        status.style.color = '#166534';
+        status.style.border = '1px solid #bbf7d0';
+        status.textContent = 'Message sent successfully! We\'ll get back to you soon.';
+        contactForm.reset();
+      })
+      .catch(function () {
+        status.style.display = 'block';
+        status.style.background = '#fef2f2';
+        status.style.color = '#991b1b';
+        status.style.border = '1px solid #fecaca';
+        status.textContent = 'Something went wrong. Please try again or email us directly.';
+      })
+      .finally(function () {
+        btn.disabled = false;
+        btnText.style.display = 'inline';
+        btnLoading.style.display = 'none';
+      });
+    });
+  }
+
   // Photo lightbox
   var lightbox = document.getElementById('lightbox');
   if (lightbox) {

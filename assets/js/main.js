@@ -218,7 +218,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // Contact form submission
   var contactForm = document.getElementById('contact-form');
   if (contactForm) {
-    var SCRIPT_URL = 'YOUR_GOOGLE_APPS_SCRIPT_URL_HERE';
+    var SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxxbesHvDnRmTpYiTgVkDPSMi64_FV3jYzPdKOnnjf_ExMNnSsTv_ihmii8GEJraUHA/exec';
 
     contactForm.addEventListener('submit', function (e) {
       e.preventDefault();
